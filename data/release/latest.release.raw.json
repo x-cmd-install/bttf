@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2839364,
       "digest": "sha256:c01f70d980972f2d1fdbb222574f04ea02140fafaf9b161c5aa74f6cd5f059bd",
-      "download_count": 32,
+      "download_count": 37,
       "created_at": "2026-11-22T21:05:43Z",
       "updated_at": "2026-11-22T21:05:44Z",
       "browser_download_url": "https://github.com/BurntSushi/bttf/releases/download/0.2.0/bttf-0.2.0-x86_64-unknown-linux-musl.tar.gz"
