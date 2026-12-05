@@ -50,12 +50,25 @@
   origversion: null
   status: rolling
   summary: CLI tool for datetime arithmetic, parsing, formatting and more
+- repo: nix_stable_26_11
+  srcname: bttf
+  visiblename: bttf
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: Command line tool for datetime arithmetic, parsing, formatting and more. Replacement for biff
+  maintainers:
+    - kristoffer.pbs@gmail.com
+    - git@paepcke.de
+  licenses:
+    - MIT
+    - Unlicense
 - repo: nix_unstable
   srcname: bttf
   visiblename: bttf
-  version: 0.1.4
+  version: 0.2.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Command line tool for datetime arithmetic, parsing, formatting and more. Replacement for biff
   maintainers:
     - kristoffer.pbs@gmail.com

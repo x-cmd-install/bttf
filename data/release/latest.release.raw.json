@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:2151e23493b71d75705584a9e0f96d52825561f6c23f33b2f99a468c4950502a",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-22T21:05:54Z",
       "updated_at": "2026-11-22T21:05:54Z",
       "browser_download_url": "https://github.com/BurntSushi/bttf/releases/download/0.2.0/bttf-0.2.0-aarch64-apple-darwin.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2517093,
       "digest": "sha256:901102e47a233046b7ad358fdd637956d49f7088c139ad4c83d9f509b80ccd5a",
-      "download_count": 49,
+      "download_count": 51,
       "created_at": "2026-11-22T21:06:08Z",
       "updated_at": "2026-11-22T21:06:08Z",
       "browser_download_url": "https://github.com/BurntSushi/bttf/releases/download/0.2.0/bttf-0.2.0-i686-pc-windows-msvc.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:6f563534b863361de9d70c867b43f45c42cb9c73b1ffe206c11bb261019a95ca",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-22T21:05:34Z",
       "updated_at": "2026-11-22T21:05:35Z",
       "browser_download_url": "https://github.com/BurntSushi/bttf/releases/download/0.2.0/bttf-0.2.0-i686-unknown-linux-gnu.tar.gz.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:2c8d7cf4c8ec20a2411988146e2b626177f6379a720750d7e11424e5dfd76f83",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-22T21:05:50Z",
       "updated_at": "2026-11-22T21:05:50Z",
       "browser_download_url": "https://github.com/BurntSushi/bttf/releases/download/0.2.0/bttf-0.2.0-s390x-unknown-linux-gnu.tar.gz.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:eaba561e195e4d35fb534bcec8b624c85d96b0b6fcdb0021eb22a5bfa74f75cf",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-22T21:05:48Z",
       "updated_at": "2026-11-22T21:05:48Z",
       "browser_download_url": "https://github.com/BurntSushi/bttf/releases/download/0.2.0/bttf-0.2.0-x86_64-apple-darwin.tar.gz.sha256"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 2565431,
       "digest": "sha256:88cb91e562f35946269423ce50b353f39e9506d611d4abbb6fcd5a28ebcea18a",
-      "download_count": 79,
+      "download_count": 84,
       "created_at": "2026-11-22T21:06:10Z",
       "updated_at": "2026-11-22T21:06:10Z",
       "browser_download_url": "https://github.com/BurntSushi/bttf/releases/download/0.2.0/bttf-0.2.0-x86_64-pc-windows-msvc.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2839364,
       "digest": "sha256:c01f70d980972f2d1fdbb222574f04ea02140fafaf9b161c5aa74f6cd5f059bd",
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2026-11-22T21:05:43Z",
       "updated_at": "2026-11-22T21:05:44Z",
       "browser_download_url": "https://github.com/BurntSushi/bttf/releases/download/0.2.0/bttf-0.2.0-x86_64-unknown-linux-musl.tar.gz"
