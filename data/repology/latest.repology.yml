@@ -29,7 +29,7 @@
   binname: bttf
   visiblename: sysutils/bttf
   version: 0.2.0
-  origversion: null
+  origversion: 0.2.0_1
   status: newest
   summary: Command-line utility for datetime arithmetic, parsing and formatting
   maintainers:
@@ -85,3 +85,29 @@
   status: newest
   licenses:
     - Unlicense|MIT
+- repo: vaur
+  srcname: bttf
+  binname: bttf
+  visiblename: bttf
+  version: 0.2.0
+  origversion: 0.2.0-1
+  status: newest
+  summary: command line tool for datetime arithmetic, parsing, formatting and more
+  maintainers:
+    - fuero@aur
+  licenses:
+    - MIT
+    - Unlicense
+- repo: vaur
+  srcname: bttf-bin
+  binname: bttf-bin
+  visiblename: bttf-bin
+  version: 0.2.0
+  origversion: 0.2.0-1
+  status: newest
+  summary: A command line tool for datetime arithmetic, parsing, formatting and more
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+    - Unlicense
